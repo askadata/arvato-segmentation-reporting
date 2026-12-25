@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+threadpoolctl
+nbformat
+nbclient
+ipykernel
+pytest
+nbconvert
